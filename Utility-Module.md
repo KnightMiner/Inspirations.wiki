@@ -2,7 +2,7 @@ The utility module is designed to add useful new tools to aid in survival. Some 
 
 ## Features
 
-The tweaks module currently contains the following features:
+The utility module currently contains the following features:
 
 ### Bricks Buttons
 <img src="/KnightMiner/Inspirations/wiki/images/utility/bricks_button.png" width="50%" alt="Pressed Bricks Button">

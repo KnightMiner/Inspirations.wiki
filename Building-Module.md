@@ -1,0 +1,56 @@
+The utility module is designed to add useful new tools to aid in survival. Some of these interact with redstone, while others are useful in other ways.
+
+## Features
+
+The building module currently contains the following features:
+
+### Bookshelf
+
+<img src="/KnightMiner/Inspirations/wiki/images/building/bookshelf.png" width="50%" alt="Each of the four bookshelf types">
+
+Bookshelves are a decorative block used to hold books
+
+
+
+### Glass Doors and Trapdoors
+
+<img src="/KnightMiner/Inspirations/wiki/images/building/glass_door.png" width="50%" alt="Glass doors and trapdoors">
+
+Glass doors and trapdoors are variants of doors and trapdoors respectively made of glass. They are identical to their wooden counterparts apart from texture and requiring silk touch to pick up after placing.
+
+
+
+### Mulch
+
+<img src="/KnightMiner/Inspirations/wiki/images/building/mulch.png" width="50%" alt="Mulch around a tree">
+
+Mulch is a craftable falling block made using sticks. It supports most plants which can be placed on dirt or grass, but will not allow saplings.
+
+Mulch comes in [eight different colors](/KnightMiner/Inspirations/wiki/images/building/mulch_colors.png), which can be crafted by using a different dye at the center of the mulch recipe.
+
+
+
+### Path
+
+<img src="/KnightMiner/Inspirations/wiki/images/building/path_tiles.png" width="50%" alt="Tile path">
+
+Paths are a decorative block similar to carpets. They can be placed on most solid surfaces and provide a small hitbox. Path comes in four variants:
+
+* [Bricks](/KnightMiner/Inspirations/wiki/images/building/path_bricks.png): made from brick blocks
+* [Rocks](/KnightMiner/Inspirations/wiki/images/building/path_rocks.png): made from cobblestone
+* [Round](/KnightMiner/Inspirations/wiki/images/building/path_round.png): made from stone
+* [Tiles](/KnightMiner/Inspirations/wiki/images/building/path_tiles.png): made from stone bricks
+
+
+
+### Rope and Chains
+
+<img src="/KnightMiner/Inspirations/wiki/images/building/rope.png" width="50%" alt="Rope hanging from a tree">
+
+Ropes and chains are decorative forms of ladders. Instead of being placed on the side of a block, it is placed on the bottom. Right clicking a rope or chain with another one of the same type will extend the rope downwards.
+
+Ropes come in three variants:
+
+* [Ropes](/KnightMiner/Inspirations/wiki/images/building/rope.png): crafted from string
+* [Vine Rope](/KnightMiner/Inspirations/wiki/images/building//vine_rope.png): crafted from vines
+* [Chains](/KnightMiner/Inspirations/wiki/images/building/chain.png): crafted from iron bars
