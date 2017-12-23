@@ -41,6 +41,14 @@ Torch levers are levers which take the appearance of a torch. They have a slight
 
 
 
+### Trapped Book
+
+<img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_book.png" width="50%" alt="Bookshelf emitting power">
+
+Placing a trapped book in a bookshelf will cause it to emit redstone power. The strength of the power is based on the slot of the book, from a strength of 2 at slot 1 to a strength of 15 at slot 14. This feature requires bookshelves from the building module to be enabled.
+
+
+
 ### Redstone Charger
 
 <img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_charger.png" width="50%" alt="Redstone charger charging a piston">
