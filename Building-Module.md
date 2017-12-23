@@ -8,7 +8,16 @@ The building module currently contains the following features:
 
 <img src="/KnightMiner/Inspirations/wiki/images/building/bookshelf.png" width="50%" alt="Each of the four bookshelf types">
 
-Bookshelves are a decorative block used to hold books
+Bookshelves are a decorative block used to hold books. Books can be placed on and removed from the shelf by right clicking, or shift-right clicking with an empty hand will open the GUI.
+
+By the bookshelf can be crafted using any wood type, and the books comes in four variants:
+
+* Default (top left): randomly sized books which take on the color of the current book in the slot.
+* Rainbow (top right): book colors from red to purple in order
+* Tomes (bottom left): consistent, brown books of the same size
+* Ancient (bottom right): brown and tan books with an adventuring theme
+
+The config file allow adding configuring which items are considered books based on automatic detection and direct overrides.
 
 
 
