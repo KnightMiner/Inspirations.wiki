@@ -12,7 +12,7 @@ The tweaks module currently contains the following features:
 
 <img src="/KnightMiner/Inspirations/wiki/images/tweaks/anvil_smash.png" width="50%" alt="Anvils breaking glass and smashing cobblestone">
 
-Anvils landing on blocks may modify the block. Glass is broken, stone is smashed into cobblestone, and many other interactions are added by default.
+Anvils landing on blocks may modify the block. Glass is broken, stone is smashed into cobblestone, cobblestone into gravel, and many other interactions are added by default.
 
 The config file supports adding new smashing and removing default ones.
 
