@@ -63,7 +63,7 @@ Carpets placed on stairs now take the shape of stairs instead of remaining flat.
 
 ### Harvest Hanging Vines (upcoming)
 
-<img src="/KnightMiner/Inspirations/wiki/images/tweaks/harvest_hanging_vines.png" width="50%" alt="Hanging vine harvested">
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/harvest_hanging_vine.png" width="50%" alt="Hanging vine harvested">
 
 When shearing vines, any vines supported by that vine will also be sheared instead of destroyed.
 
@@ -90,6 +90,6 @@ Bone meal now has two additional uses:
 
 ### More Cauldron Recipes (upcoming)
 
-<img src="/KnightMiner/Inspirations/wiki/images/tweaks/cauldron_recipes.png" width="50%" alt="Wetting a sponge">
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/cauldron_recipe.png" width="50%" alt="Wetting a sponge">
 
 Inspirations adds additional recipes upon right clicking a cauldron, including cleaning sticky pistons and wetting sponges. There is additionally a config to add more recipes
