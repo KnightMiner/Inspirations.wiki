@@ -4,6 +4,8 @@ The utility module is designed to add useful new tools to aid in survival. Some 
 
 The utility module currently contains the following features:
 
+
+
 ### Bricks Buttons
 <img src="/KnightMiner/Inspirations/wiki/images/utility/bricks_button.png" width="50%" alt="Pressed Bricks Button">
 
@@ -46,6 +48,14 @@ Torch levers are levers which take the appearance of a torch. They have a slight
 <img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_book.png" width="50%" alt="Bookshelf emitting power">
 
 Placing a trapped book in a bookshelf will cause it to emit redstone power. The strength of the power is based on the slot of the book, from a strength of 2 at slot 1 to a strength of 15 at slot 14. This feature requires bookshelves from the building module to be enabled.
+
+
+
+### Redstone Barrel (upcoming)
+
+<img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_barrel.png" width="50%" alt="A redstone barrel being moved by a piston">
+
+Redstone barrels are a block that can emit a configurable redstone signal, while still being movable by pistons. Right clicking the block with redstone will increase the level of redstone and the comparator signal, while right clicking it with any other item will decrease the level.
 
 
 
