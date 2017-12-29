@@ -20,7 +20,7 @@ The config file supports adding new smashing and removing default ones.
 
 <img src="/KnightMiner/Inspirations/wiki/images/tweaks/better_cauldron_item.png" width="50%" alt="Cauldron in the inventory">
 
-Cauldrons now their 3D model for the inventory item instead of the 2D sprite.
+Cauldrons now use their 3D model for the inventory item instead of the 2D sprite.
 
 
 
