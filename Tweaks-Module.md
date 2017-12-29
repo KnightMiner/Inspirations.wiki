@@ -16,6 +16,14 @@ The config file supports adding new smashing and removing default ones.
 
 
 
+### Better Cauldron Item Model (upcoming)
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/better_cauldron_item.png" width="50%" alt="Cauldron in the inventory">
+
+Cauldrons now their 3D model for the inventory item instead of the 2D sprite.
+
+
+
 ### Cauldron Brewing (upcoming)
 
 <img src="/KnightMiner/Inspirations/wiki/images/tweaks/cauldron_brewing.png" width="50%" alt="Brewing a strength potion in a cauldron">
