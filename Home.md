@@ -7,3 +7,7 @@ Currently, the mod is divided into three main modules:
 * **[[Building Module]]**: Adds additional building blocks to the game
 * **[[Utility Module]]**: Adds tools to improve survival
 * **[[Tweaks Module]]**: Contains small tweaks to vanilla
+
+In addition, there is one upcoming module:
+
+* **[[Recipes Module]]**: Adds additional methods for crafting resources
