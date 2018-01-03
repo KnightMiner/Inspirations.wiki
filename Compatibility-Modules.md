@@ -15,7 +15,7 @@ When Tough As Nails is loaded, the following features exist:
 
 
 ### Dirty Water in Cauldrons
-<img src="/KnightMiner/Inspirations/wiki/images/compatibility/tan_cualdron.png" width="50%" alt="Dirty water in a cauldron">
+<img src="/KnightMiner/Inspirations/wiki/images/compatibility/tan_cauldron.png" width="50%" alt="Dirty water in a cauldron">
 
 Filling a cauldron will fill with dirty water, which must be filtered to be useable in non-dye recipes. The water can be filtered in the cauldron.
 
