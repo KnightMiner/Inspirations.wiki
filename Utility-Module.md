@@ -15,6 +15,14 @@ This block comes in either clay brick or nether brick variants.
 
 
 
+### Carpeted Trapdoor
+
+<img src="/KnightMiner/Inspirations/wiki/images/utility/carpeted_trapdoor.png" width="50%" alt="An open carpeted trapdoor, revealing a secret ladder">
+
+Crafting a carpet with a wooden trapdoor will create a carpeted trapdoor. When closed, this looks almost identical to a carpet block, but can be opened to reveal a secret passageway.
+
+
+
 ### Charged Arrow
 
 <img src="/KnightMiner/Inspirations/wiki/images/utility/charged_arrow.png" width="50%" alt="Charged arrow hitting a redstone lamp">
@@ -51,7 +59,7 @@ Placing a trapped book in a bookshelf will cause it to emit redstone power. The 
 
 
 
-### Redstone Barrel (upcoming)
+### Redstone Barrel
 
 <img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_barrel.png" width="50%" alt="A redstone barrel being moved by a piston">
 
@@ -66,3 +74,11 @@ Redstone barrels are a block that can emit a configurable redstone signal, while
 The redstone charger is an item which can be used on a block to produce a quick redstone pulse. This pulse will "strongly power" the block that was right clicked and weakly power surrounding blocks.
 
 The pulse will last for about 1 second, or the same length as a button. If sneaking when right clicking though, the pulse will only last 1 redstone tick.
+
+
+
+### Redstone Torch Lever
+
+<img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_torch_lever.png" width="50%" alt="Redstone torch lever being toggled by a pressure plate">
+
+The redstone torch lever is similar to a lever, except it only emits redstone power into the block it is on. Additionally, it is highly sensitive to redstone changes, meaning if it receives redstone power on any side it will toggle it's state.

@@ -1,4 +1,6 @@
-The tweaks module is designed to add or change vanilla features. It currently consists of the following features.
+The recipes module is designed to add new ways to craft.
+
+
 
 ## Features
 
@@ -16,7 +18,7 @@ The config file supports adding new smashing and removing default ones.
 
 
 
-### Cauldron Brewing (upcoming)
+### Cauldron Brewing
 
 <img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_brewing.png" width="50%" alt="Brewing a strength potion in a cauldron">
 
@@ -28,7 +30,7 @@ Since this feature adds a tile entity to cauldrons, it prevents them from being 
 
 
 
-### Cauldron Dyeing (upcoming)
+### Cauldron Dyeing
 
 <img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_dyeing.png" width="50%" alt="Dyeing leather armor in a cauldron">
 
@@ -38,7 +40,7 @@ If the cauldron contains just a single dye rather than multiple dyes mixed, it c
 
 
 
-### Cauldron Stew (upcoming)
+### Cauldron Stew
 
 <img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_stew.png" width="50%" alt="Making stew in a cauldron">
 
@@ -49,7 +51,7 @@ In addition, this feature adds the ability for more recipes using fluids other t
 
 
 
-### More Cauldron Recipes (upcoming)
+### More Cauldron Recipes
 
 <img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_recipe.png" width="50%" alt="Wetting a sponge">
 

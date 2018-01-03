@@ -23,6 +23,14 @@ The config file allow adding configuring which items are considered books based 
 
 
 
+### Enlightened Bushes
+
+<img src="/KnightMiner/Inspirations/wiki/images/building/enlightened_bushes.png" width="50%" alt="A tree decorated with enlightened bushes">
+
+Enlightened bushes are crafted using any leaves and glowstone. They are essentially leaves which produce a small level of light, useful for decorating for holidays.
+
+
+
 ### Glass Doors and Trapdoors
 
 <img src="/KnightMiner/Inspirations/wiki/images/building/glass_door.png" width="50%" alt="Glass doors and trapdoors">
@@ -54,6 +62,8 @@ Paths are a decorative block similar to carpets. They can be placed on most soli
 
 
 
+
+
 ### Rope and Chains
 
 <img src="/KnightMiner/Inspirations/wiki/images/building/rope.png" width="50%" alt="Rope hanging from a tree">
@@ -65,3 +75,13 @@ Ropes come in three variants:
 * [Ropes](/KnightMiner/Inspirations/wiki/images/building/rope.png): crafted from string
 * [Vine Rope](/KnightMiner/Inspirations/wiki/images/building//vine_rope.png): crafted from vines
 * [Chains](/KnightMiner/Inspirations/wiki/images/building/chain.png): crafted from iron bars
+
+
+
+### Small Flowers
+
+<img src="/KnightMiner/Inspirations/wiki/images/building/small_flowers.png" width="50%" alt="Small flowers with their larger counterparts">
+
+Breaking the bottom block of rose bushes, lilacs, and peony's with shears will drop two small flowers of the same type. These flowers can have bone meal applied to make them the large version again.
+
+The texture for syringa (small lilac) was created by [/u/TheTrone](https://www.reddit.com/user/TheTrone)
