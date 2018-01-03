@@ -27,7 +27,7 @@ The config file allow adding configuring which items are considered books based 
 
 <img src="/KnightMiner/Inspirations/wiki/images/building/enlightened_bushes.png" width="50%" alt="A tree decorated with enlightened bushes">
 
-Enlightened bushes are crafted using any leaves and glowstone. They are essentially leaves which produce a small level of light, useful for decorating for holidays.
+Enlightened bushes are crafted using any leaves and glowstone. They are essentially leaves which produce a small level of light, useful for decorating for holidays. These bushes come in [several different colors](/KnightMiner/Inspirations/wiki/images/building/mulch_colors.png) in addition to the normal lights.
 
 
 
