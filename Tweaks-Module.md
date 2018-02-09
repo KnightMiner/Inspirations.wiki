@@ -22,6 +22,14 @@ Flower pots can now hold any type of flower, including modded flowers. This uses
 
 
 
+### Colored Enchanted Book Ribbons
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/colored_enchanted_ribbons.png" width="50%" alt="An enchanted book of each rarity">
+
+The ribbon on enchanted books is now colored based on the enchantment rarity. Common enchantments are red, uncommon orange, rare green, and very rare purple.
+
+
+
 ### Desaddle Pigs
 <img src="/KnightMiner/Inspirations/wiki/images/tweaks/desaddle_pig.png" width="50%" alt="Desaddling a pig">
 
@@ -96,3 +104,19 @@ Bone meal now has two additional uses:
 * Using bone meal on sand has a chance to produce dead bushes
 * Using bone meal on mycelium has a chance to produce red or brown mushrooms
 
+
+
+
+### More Potions
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/more_potions.png" width="50%" alt="New potions in a brewing stand">
+
+Some unbrewable vanilla potions now have a recipe:
+
+- Potions of haste can be brewed using a new silverfish drop, silverfish powder
+- Potions of fatigue can be brewed using a potion of haste and a fermented spider eye
+- Potions of hunger can be brewed using a potion of regeneration and a fermented spider eye
+- Potions of levitation can be brewed using a potion of leaping and a fermented spider eye
+- Potions of resistance can be brewed using a shulker shell
+- Potions of blindness can be brewed using an ink sac
+- Potions of decay can be brewed using a new wither skeleton drop, withered bones.
