@@ -24,7 +24,7 @@ Flower pots can now hold any type of flower, including modded flowers. This uses
 
 ### Colored Enchanted Book Ribbons
 
-<img src="/KnightMiner/Inspirations/wiki/images/tweaks/colored_enchanted_ribbons.png" width="50%" alt="An enchanted book of each rarity">
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/colored_enchanted_ribbon.png" width="50%" alt="An enchanted book of each rarity">
 
 The ribbon on enchanted books is now colored based on the enchantment rarity. Common enchantments are red, uncommon orange, rare green, and very rare purple.
 
