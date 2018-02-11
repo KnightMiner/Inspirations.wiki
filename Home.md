@@ -10,3 +10,5 @@ Currently, the mod is divided into four main modules:
 * **[[Tweaks Module]]**: Contains small tweaks to vanilla
 
 In addition, there are various **[[Compatibility Modules]]** which add compatibility between Inspirations features and other mods.
+
+To download, check out the releases tab or grab it [from CurseForge](https://minecraft.curseforge.com/projects/inspirations).
