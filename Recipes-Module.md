@@ -44,7 +44,7 @@ If the cauldron contains just a single dye rather than multiple dyes mixed, it c
 
 <img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_stew.png" width="50%" alt="Making stew in a cauldron">
 
-Mushroom, rabbit, and beetroot stew can all be made in a cauldron. Simply right click the proper ingredients into a water filled cauldron above fire. (mushroom and rabbit stew will require some pre-crafting). If the water is already dyed, the colors will mix.
+Mushroom, rabbit, and beetroot stew can all be made in a cauldron. Simply right click the proper ingredients into a water filled cauldron above fire. (mushroom and rabbit stew will require some pre-crafting).
 
 In addition, this feature adds the ability for more recipes using fluids other than water to be added using the API.
 
