@@ -65,4 +65,4 @@ Additionally, a few extra recipes exist to combine dyed bottles than normal dyes
 
 <img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_recipe.png" width="50%" alt="Wetting a sponge">
 
-Inspirations adds additional recipes upon right clicking a cauldron, including cleaning sticky pistons and wetting sponges. There is additionally a config to add more recipes
+Inspirations adds additional recipes upon right clicking a cauldron, including cleaning sticky pistons and wetting sponges. There is additionally a config to add more recipes or recipes can be added using CraftTweaker.
