@@ -1,6 +1,6 @@
 [[Home]]<br>
-[[Making an addon]]<br>
-**Modules**
+[[Making an addon]]
+#### Modules
 
 * [[Building|Building Module]]
 * [[Recipes|Recipes Module]]
