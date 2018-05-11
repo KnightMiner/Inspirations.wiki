@@ -1,0 +1,10 @@
+==== Main ====
+: [[Home]]
+: [[Making an addon]]
+
+==== Modules ====
+: [[Building Module|Building]]
+: [[Recipes Module|Recipes]]
+: [[Tweaks Module|Tweaks]]
+: [[Utility Module|Utility]]
+: [[Compatibility Modules|Compatibility]]
