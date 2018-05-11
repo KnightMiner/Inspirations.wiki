@@ -1,6 +1,5 @@
 [[Home]]<br>
-[[Making an addon]]
-***
+[[Making an addon]]<br>
 **Modules**
 
 * [[Building|Building Module]]
