@@ -14,10 +14,10 @@ When Tough As Nails is loaded, the following features exist:
 
 
 
-### Dirty Water in Cauldrons
+### Purifying Water in Cauldrons
 <img src="/KnightMiner/Inspirations/wiki/images/compatibility/tan_cauldron.png" width="50%" alt="Dirty water in a cauldron">
 
-Filling a cauldron will fill with dirty water, which must be filtered to be useable in non-dye recipes. The water can be filtered in the cauldron.
+Water in cauldrons can be filtered using filters to make purified water in a cauldron. That water can be pulled out using water bottles to make purified water bottles.
 
 
 
@@ -25,4 +25,4 @@ Filling a cauldron will fill with dirty water, which must be filtered to be usea
 
 <img src="/KnightMiner/Inspirations/wiki/images/compatibility/tan_drinks.png" width="50%" alt="Making juice in a cauldron">
 
-Juices can be made in a cauldron by adding sugar then the relevant ingredient to the cauldron.
+Juices can be made in a cauldron by adding sugar to purified water then adding the relevant ingredient to the cauldron.
