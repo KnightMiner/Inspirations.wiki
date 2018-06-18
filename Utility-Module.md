@@ -15,6 +15,14 @@ This block comes in either clay brick or nether brick variants.
 
 
 
+### Carpeted Pressure Plate
+
+<img src="/KnightMiner/Inspirations/wiki/images/utility/carpeted_pressure_plate.png" width="50%" alt="A creeper triggering a pressure plate under carpet">
+
+Placing a carpet on a stone pressure plate conceals the pressure plate under the carpet, making it harder to see.
+
+
+
 ### Carpeted Trapdoor
 
 <img src="/KnightMiner/Inspirations/wiki/images/utility/carpeted_trapdoor.png" width="50%" alt="An open carpeted trapdoor, revealing a secret ladder">

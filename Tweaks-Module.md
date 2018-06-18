@@ -30,6 +30,14 @@ The ribbon on enchanted books is now colored based on the enchantment rarity. Co
 
 
 
+### Colored Firework Item
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/colored_fireworks_item.png" width="50%" alt="Some fireworks in various colors">
+
+The stripes on fireworks will tint based on the color of the first star in the fireworks. The top of the firework will tint based on the color of the second star. The color of the fuse will tint based on the firework duration.
+
+
+
 ### Desaddle Pigs
 <img src="/KnightMiner/Inspirations/wiki/images/tweaks/desaddle_pig.png" width="50%" alt="Desaddling a pig">
 
@@ -120,3 +128,11 @@ Some unbrewable vanilla potions now have a recipe:
 - Potions of resistance can be brewed using a shulker shell
 - Potions of blindness can be brewed using an ink sac
 - Potions of decay can be brewed using a new wither skeleton drop, withered bones.
+
+
+
+### Lily Pads Break Falls
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/break_lily_pad.png" width="50%" alt="A lily pad breaking a fall">
+
+Landing on a lily pad now break fall damage, though it also breaks the lily pad itself.
