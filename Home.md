@@ -6,7 +6,8 @@ Currently, the mod is divided into four main modules:
 
 * **[[Building Module]]**: Adds additional building blocks to the game
 * **[[Recipes Module]]**: Adds additional methods for crafting resources
-* **[[Utility Module]]**: Adds tools to improve survival
+* **[[Tools Module]]**: Adds tools to improve survival
+* **[[Utility Module]]**: Adds functional blocks for automation
 * **[[Tweaks Module]]**: Contains small tweaks to vanilla
 
 In addition, there are various **[[Compatibility Modules]]** which add compatibility between Inspirations features and other mods.
