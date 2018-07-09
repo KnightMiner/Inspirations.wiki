@@ -57,7 +57,7 @@ Placing a trapped book in a bookshelf will cause it to emit redstone power. The 
 
 ### Pipe
 
-<img src="/KnightMiner/Inspirations/wiki/images/utility/pipe.png" width="50%" alt="A collection of hoppers and pipes connected to a chest">
+<img src="/KnightMiner/Inspirations/wiki/images/utility/pipes.png" width="50%" alt="A collection of hoppers and pipes connected to a chest">
 
 Pipes are a cheaper and more efficient version of hoppers. They can be placed in all 6 directions (though up is configurable) to push items into inventories. Unlike hoppers, pipes cannot extract items from other inventories or the world, so they require a hopper to start the chain.
 
