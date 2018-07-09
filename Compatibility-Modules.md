@@ -29,7 +29,7 @@ When Tough As Nails is loaded, the following features exist:
 ### Purifying Water in Cauldrons
 <img src="/KnightMiner/Inspirations/wiki/images/compatibility/tan_cauldron.png" width="50%" alt="Dirty water in a cauldron">
 
-Water in cauldrons can be filtered using filters to make purified water in a cauldron. That water can be pulled out using water bottles to make purified water bottles.
+Water in cauldrons can be filtered using filters to make purified water in a cauldron. That water can be pulled out using water bottles to make purified water bottles or a canteen to make a purified water canteen.
 
 
 
