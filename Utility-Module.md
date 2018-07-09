@@ -33,7 +33,7 @@ Crafting a carpet with a wooden trapdoor will create a carpeted trapdoor. When c
 
 ### Collector
 
-<img src="/KnightMiner/Inspirations/wiki/images/utility/collector.png" width="50%" alt="A collector grabbing a sapling that landed on the pressure plate">
+<img src="/KnightMiner/Inspirations/wiki/images/utility/collector.png" width="50%" alt="Collectors facing in various directions">
 
 Collectors are a new block that can pull items from the world and inventories, similarly to a hopper. Unlike the hopper and similarly to a dropper, they can be placed in all six directions and require a redstone pulse to active. Additionally, they cannot place items into inventories, requiring a hopper to remove items from them.
 
