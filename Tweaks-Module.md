@@ -117,6 +117,6 @@ Some unbrewable vanilla potions now have a recipe:
 
 ### Stackable Crafting
 
-<img src="/KnightMiner/Inspirations/wiki/images/tweaks/stackabke_crafting.png" width="50%" alt="Alternate dispenser recipe">
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/stackable_crafting.png" width="50%" alt="Alternate dispenser recipe">
 
 A new recipe for a dispenser is added in addition to the default one to allow dispensers to be crafted using a stackable item. It is done by surrounding a dropper with the bow recipe. Additionally, if collectors from the utility module are enabled a recipe is added for them by surrounding a dropper with the fishing rod recipe.
