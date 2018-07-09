@@ -13,8 +13,7 @@ The tools module currently contains the following features:
 Charged arrows are a variant of arrows crafted using redstone instead of flint. They will do less damage, but if they hit a block it will produce a redstone pulse lasting about 1 second.
 
 
-
-### Charged Arrow
+### Crook
 
 <img src="/KnightMiner/Inspirations/wiki/images/tools/crook.png" width="50%" alt="Getting a sapling from a tree using a crook">
 
