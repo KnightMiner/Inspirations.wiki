@@ -77,14 +77,6 @@ Flower pots will emit a comparator signal, with the following values:
 
 
 
-### Harvest Hanging Vines
-
-<img src="/KnightMiner/Inspirations/wiki/images/tweaks/harvest_hanging_vine.png" width="50%" alt="Hanging vine harvested">
-
-When shearing vines, any vines supported by that vine will also be sheared instead of destroyed.
-
-
-
 ### Heartbeets
 
 <img src="/KnightMiner/Inspirations/wiki/images/tweaks/heartbeet.png" width="50%" alt="Harvested Heartbeet">
@@ -92,14 +84,6 @@ When shearing vines, any vines supported by that vine will also be sheared inste
 Heartbeets rarely drop from fully grown beetroot crops. When eaten, they give 5 seconds of regeneration and restore slightly more hunger than normal beetroots. They can additionally be used in a brewing stand to make a potion of regeneration.
 
 The heartbeet texture was created by [/u/nox-cgt](https://www.reddit.com/user/nox-cgt).
-
-
-
-### Melon Shearing
-
-<img src="/KnightMiner/Inspirations/wiki/images/tweaks/melon_shearing.png" width="50%" alt="Bonemeal on sand">
-
-Breaking a melon block with shears will cause it to drop all nine melon slices, like in the Pocket Edition.
 
 
 
@@ -131,8 +115,8 @@ Some unbrewable vanilla potions now have a recipe:
 
 
 
-### Lily Pads Break Falls
+### Stackable Crafting
 
-<img src="/KnightMiner/Inspirations/wiki/images/tweaks/break_lily_pad.png" width="50%" alt="A lily pad breaking a fall">
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/stackabke_crafting.png" width="50%" alt="Alternate dispenser recipe">
 
-Landing on a lily pad now break fall damage, though it also breaks the lily pad itself.
+A new recipe for a dispenser is added in addition to the default one to allow dispensers to be crafted using a stackable item. It is done by surrounding a dropper with the bow recipe. Additionally, if collectors from the utility module are enabled a recipe is added for them by surrounding a dropper with the fishing rod recipe.

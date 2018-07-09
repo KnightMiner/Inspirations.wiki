@@ -2,19 +2,27 @@ The recipes module is designed to add new ways to craft.
 
 
 
-## Features
-
-The tweaks module currently contains the following features:
-
-
-
-### Anvil Smashing
+## Anvil Smashing
 
 <img src="/KnightMiner/Inspirations/wiki/images/recipes/anvil_smash.png" width="50%" alt="Anvils breaking glass and smashing cobblestone">
 
 Anvils landing on blocks may modify the block. Glass is broken, stone is smashed into cobblestone, and many other interactions are added by default.
 
 The config file supports adding new smashing and removing default ones.
+
+
+
+## Better Cauldrons
+
+<img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_recipe.png" width="50%" alt="Wetting a sponge">
+
+Inspirations adds many improvements to the cauldron as part of this module. Cauldrons gain an additional recipe system and are allowed to hold liquids besides water, fluids, and potions.
+
+Along side recipes, the fluid contents will apply an effect to the player, with hot fluids or boiling liquids burning the player and potions applying their effect. Additionally, cauldrons can be made to fill faster from rain as vanilla is very slow.
+
+If an item is dropped into the cauldron, it will try and perform a recipe with the current fluid. This allows automation using a dropper to add items and a hopper or collector to remove the result.
+
+Since this feature adds a tile entity to cauldrons, it prevents them from being moved by pistons. For a block with similar behavior, check out the redstone barrel from the utility module.
 
 
 
@@ -26,7 +34,7 @@ Right clicking a cauldron which is over a fire block with brewing ingredients wi
 
 After brewing, the cauldron can be right clicked with a regular glass bottle, a new splash potion bottle or lingering potion bottle, or arrows to put the potion in a usable form.
 
-Since this feature adds a tile entity to cauldrons, it prevents them from being moved by pistons. For a block with similar behavior, check out the redstone barrel from the utility module.
+By default, each potion ingredient will brew two potions to m, meaning a full cauldron requires a stack of two of the ingredient. This allows brewing stands to still be useful and prevents breaking balance when bigger cauldrons is enabled. This can be disabled in the config to allow a full cauldron of potions to be made with a single ingredient.
 
 
 
@@ -42,11 +50,27 @@ If the cauldron contains just a single dye rather than multiple dyes mixed, it c
 
 ### Cauldron Stew
 
-<img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_stew.png" width="50%" alt="Making stew in a cauldron">
+<img src="D:/Video%20Games/Minecraft/Mods/Wiki/Inspirations/KnightMiner/Inspirations/wiki/images/recipes/cauldron_stew.png" width="50%" alt="Making stew in a cauldron">
 
 Mushroom, rabbit, and beetroot stew can all be made in a cauldron. Simply right click the proper ingredients into a water filled cauldron above fire. (mushroom and rabbit stew will require some pre-crafting).
 
-In addition, this feature adds the ability for more recipes using fluids other than water to be added using the API.
+In addition, this feature adds the ability for more recipes using fluids other than water to be added using the API. To improve customizability, milk is added as a fluid in addition to the vanilla water and lava and the stews added by this feature.
+
+
+
+### Bigger Cauldrons
+
+<img src="/KnightMiner/Inspirations/wiki/images/recipes/bigger_cauldron.png" width="50%" alt="Cauldrons containing between 0 and 4 bottles">
+
+If enabled in the config, cauldrons can hold up to 4 bottles instead of 3. This allows better balancing with other mods as each layer can be equated to 250mb instead of 333 1/3mb. This is disabled by default as it may break other mod's assumptions on how much a cauldron holds, so using CraftTweaker to adjust their recipes is required.
+
+
+
+### Cauldrons Drop Contents
+
+<img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldrons_drop_contents.png" width="50%" alt="A broken cauldron dropping a potion">
+
+When breaking a cauldron full of a fluid, that fluid will be left behind as a source block, encouraging emptying the cauldron before breaking. Additionally, breaking a cauldron containing a potion will leave a lingering potion behind. This feature is disabled by default since it may be unexpected behavior.
 
 
 
@@ -57,12 +81,3 @@ In addition, this feature adds the ability for more recipes using fluids other t
 Right clicking a cauldron filled with dyed water allow storing it in a bottle. If the water is pure, or it comes from just one dye, it can be used in crafting in place of dyes.
 
 Additionally, a few extra recipes exist to combine dyed bottles than normal dyes, allowing crafting green and brown.
-
-
-
-
-### More Cauldron Recipes
-
-<img src="/KnightMiner/Inspirations/wiki/images/recipes/cauldron_recipe.png" width="50%" alt="Wetting a sponge">
-
-Inspirations adds additional recipes upon right clicking a cauldron, including cleaning sticky pistons and wetting sponges. There is additionally a config to add more recipes or recipes can be added using CraftTweaker.

@@ -31,23 +31,11 @@ Crafting a carpet with a wooden trapdoor will create a carpeted trapdoor. When c
 
 
 
-### Charged Arrow
+### Collector
 
-<img src="/KnightMiner/Inspirations/wiki/images/utility/charged_arrow.png" width="50%" alt="Charged arrow hitting a redstone lamp">
+<img src="/KnightMiner/Inspirations/wiki/images/utility/collector.png" width="50%" alt="A collector grabbing a sapling that landed on the pressure plate">
 
-Charged arrows are a variant of arrows crafted using redstone instead of flint. They will do less damage, but if they hit a block it will produce a redstone pulse lasting about 1 second.
-
-
-
-### Lock and Key
-
-<img src="/KnightMiner/Inspirations/wiki/images/utility/lock_and_key.png" width="50%" alt="Chest locked using a lock">
-
-The lock is an item which can be used to lock supported containers. To use, it simply needs to be renamed in an anvil then the container must be right clicked with the lock.
-
-A locked container can only be opened using an item which has the same name as the lock, so a lock named "Password" requires a key named "Password".
-
-A lock can be removed by shift-right clicking on the container with a key that has the same name as the lock.
+Collectors are a new block that can pull items from the world and inventories, similarly to a hopper. Unlike the hopper and similarly to a dropper, they can be placed in all six directions and require a redstone pulse to active. Additionally, they cannot place items into inventories, requiring a hopper to remove items from them.
 
 
 
@@ -67,21 +55,11 @@ Placing a trapped book in a bookshelf will cause it to emit redstone power. The 
 
 
 
-### Redstone Barrel
+### Pipe
 
-<img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_barrel.png" width="50%" alt="A redstone barrel being moved by a piston">
+<img src="/KnightMiner/Inspirations/wiki/images/utility/pipe.png" width="50%" alt="A collection of hoppers and pipes connected to a chest">
 
-Redstone barrels are a block that can emit a configurable redstone signal, while still being movable by pistons. Right clicking the block with redstone will increase the level of redstone and the comparator signal, while right clicking it with any other item will decrease the level.
-
-
-
-### Redstone Charger
-
-<img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_charger.png" width="50%" alt="Redstone charger charging a piston">
-
-The redstone charger is an item which can be used on a block to produce a quick redstone pulse. This pulse will "strongly power" the block that was right clicked and weakly power surrounding blocks.
-
-The pulse will last for about 1 second, or the same length as a button. If sneaking when right clicking though, the pulse will only last 1 redstone tick.
+Pipes are a cheaper and more efficient version of hoppers. They can be placed in all 6 directions (though up is configurable) to push items into inventories. Unlike hoppers, pipes cannot extract items from other inventories or the world, so they require a hopper to start the chain.
 
 
 
