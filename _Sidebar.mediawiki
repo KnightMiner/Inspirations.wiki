@@ -5,6 +5,7 @@
 ==== Modules ====
 : [[Building Module|Building]]
 : [[Recipes Module|Recipes]]
+: [[Tools Module|Tools]]
 : [[Tweaks Module|Tweaks]]
 : [[Utility Module|Utility]]
 : [[Compatibility Modules|Compatibility]]
