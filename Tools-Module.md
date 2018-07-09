@@ -29,10 +29,9 @@ Crooks are a new tool that increase sapling drops when used to break leaves and 
 If preferred, a config option exists to grant the increased sapling drop ability to hoes instead of adding a new tool.
 
 
-
 ### Harvest Hanging Vines
 
-<img src="D:/Video%20Games/Minecraft/Mods/Wiki/Inspirations/KnightMiner/Inspirations/wiki/images/tweaks/harvest_hanging_vine.png" width="50%" alt="Hanging vine harvested">
+<img src="/KnightMiner/Inspirations/wiki/images/tools/harvest_hanging_vine.png" width="50%" alt="Hanging vine harvested">
 
 When shearing vines, any vines supported by that vine will also be sheared instead of destroyed.
 
@@ -52,7 +51,7 @@ A lock can be removed by shift-right clicking on the container with a key that h
 
 ### Melon Shearing
 
-<img src="D:/Video%20Games/Minecraft/Mods/Wiki/Inspirations/KnightMiner/Inspirations/wiki/images/tweaks/melon_shearing.png" width="50%" alt="Bonemeal on sand">
+<img src="/KnightMiner/Inspirations/wiki/images/tools/melon_shearing.png" width="50%" alt="Bonemeal on sand">
 
 Breaking a melon block with shears will cause it to drop all nine melon slices, like in the Pocket Edition.
 
