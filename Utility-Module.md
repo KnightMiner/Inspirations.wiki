@@ -1,6 +1,6 @@
 The utility module is designed to add useful new tools to aid in survival. Some of these interact with redstone, while others are useful in other ways.
 
-## Features
+## Utility
 
 The utility module currently contains the following features:
 
@@ -36,6 +36,14 @@ Crafting a carpet with a wooden trapdoor will create a carpeted trapdoor. When c
 <img src="/KnightMiner/Inspirations/wiki/images/utility/collector.png" width="50%" alt="A collector grabbing a sapling that landed on the pressure plate">
 
 Collectors are a new block that can pull items from the world and inventories, similarly to a hopper. Unlike the hopper and similarly to a dropper, they can be placed in all six directions and require a redstone pulse to active. Additionally, they cannot place items into inventories, requiring a hopper to remove items from them.
+
+
+
+### Dispensers Fill Fluid Tanks
+
+<img src="/KnightMiner/Inspirations/wiki/images/utility/dispenser-fluid.png" width="50%" alt="A dispenser filling a Ceramics barrel with water">
+
+Dispensers can now fill any fluid tank using a fluid container. This works with nearly any modded tank, plus vanilla cauldrons if the extended cauldrons is enabled in the recipes module. By default just vanilla iron and Ceramics clay buckets are supported, but more fluid items can be added in the config.
 
 
 

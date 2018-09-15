@@ -1,6 +1,6 @@
 The utility module is designed to add useful new tools to aid in survival. Some of these interact with redstone, while others are useful in other ways.
 
-## Features
+## Building
 
 The building module currently contains the following features:
 

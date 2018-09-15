@@ -1,6 +1,6 @@
 The tweaks module is designed to add or change vanilla features. It currently consists of the following features.
 
-## Features
+## Tweaks
 
 The tweaks module currently contains the following features:
 
@@ -96,6 +96,17 @@ Bone meal now has two additional uses:
 * Using bone meal on sand has a chance to produce dead bushes
 * Using bone meal on mycelium has a chance to produce red or brown mushrooms
 
+
+
+### More Seeds
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/seeds.png" width="50%" alt="Growing cactus and sugar cane, with some extra seeds on the ground">
+
+Inspirations adds in additional seeds for either survival or to add crop recipes in a modpack.
+
+Carrots and potatoes get seeds which act identically to planting a carrot or potato, except the seeds cannot be eaten. Additionally, breaking a carrot or potato crop when it is not fully grown will now drop the respective seeds. If enabled, both seeds will be dropped from breaking tall grass.
+
+Cactus and sugar cane seeds are an alternative way of farming the respective crop. Cactus and sugar cane can be crafted into multiple of their respective seeds, which can be planted to slowly grow into the full crop block.
 
 
 

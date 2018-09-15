@@ -20,7 +20,7 @@ Inspirations adds many improvements to the cauldron as part of this module. Caul
 
 Along side recipes, the fluid contents will apply an effect to the player, with hot fluids or boiling liquids burning the player and potions applying their effect. Additionally, cauldrons can be made to fill faster from rain as vanilla is very slow.
 
-If an item is dropped into the cauldron, it will try and perform a recipe with the current fluid. This allows automation using a dropper to add items and a hopper or collector to remove the result.
+If an item is dropped into the cauldron, it will try and perform a recipe with the current fluid. This allows automation using a dropper to add items and a hopper or collector to remove the result. Likewise, cauldrons now act as a fluid tank, allowing some modded pipes to fill them. It is limited to 1000mb increments (250mb if bigger cauldrons is enabled), but the dispenser filling fluid tanks from the utility module will easily support this.
 
 Since this feature adds a tile entity to cauldrons, it prevents them from being moved by pistons. For a block with similar behavior, check out the redstone barrel from the utility module.
 
@@ -55,6 +55,16 @@ If the cauldron contains just a single dye rather than multiple dyes mixed, it c
 Mushroom, rabbit, and beetroot stew can all be made in a cauldron. Simply right click the proper ingredients into a water filled cauldron above fire. (mushroom and rabbit stew will require some pre-crafting).
 
 In addition, this feature adds the ability for more recipes using fluids other than water to be added using the API. To improve customizability, milk is added as a fluid in addition to the vanilla water and lava and the stews added by this feature.
+
+
+
+### Dispensers Fill Cauldrons
+
+<img src="/KnightMiner/Inspirations/wiki/images/recipes/dispenser_cauldron.png" width="50%" alt="Cauldrons being filled with mushroom stew using a dispenser">
+
+Dispensers can perform a small list of cauldron recipes to fill and empty the cauldron with fluids. This is primarily items such as potions, stews, and colored water bottles. More items can be added in the config, even allowing non-fluid container recipes.
+
+Note that items such as buckets are handled through the utility module's dispensers fill fluid tanks, though if that feature is disabled it is easy to add buckets to the config for this feature.
 
 
 

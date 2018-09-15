@@ -2,15 +2,27 @@ The tools module is designed to add useful new tools to aid in survival. Some of
 
 
 
-## Features
+## Tools
 
 The tools module currently contains the following features:
+
+### Barometer
+
+<img src="/KnightMiner/Inspirations/wiki/images/tools/barometer.png" width="50%" alt="A barometer showing the player's height">
+
+Barometers are a new item to determine altitude in the world. The glass capsule  will be more full when lower, and will empty as the player rises in the world. It will fill quicker at lower levels, so half full is around sea level.
+
+This is intended as a feature for mod packs which disable the debug screen, as it still allows players to determine their relative altitude.
+
+
 
 ### Charged Arrow
 
 <img src="/KnightMiner/Inspirations/wiki/images/tools/charged_arrow.png" width="50%" alt="Charged arrow hitting a redstone lamp">
 
 Charged arrows are a variant of arrows crafted using redstone instead of flint. They will do less damage, but if they hit a block it will produce a redstone pulse lasting about 1 second.
+
+
 
 
 ### Crook
@@ -26,6 +38,8 @@ Crooks are a new tool that increase sapling drops when used to break leaves and 
 * Wither Bone: withers mobs
 
 If preferred, a config option exists to grant the increased sapling drop ability to hoes instead of adding a new tool.
+
+
 
 
 ### Harvest Hanging Vines
@@ -53,6 +67,16 @@ A lock can be removed by shift-right clicking on the container with a key that h
 <img src="/KnightMiner/Inspirations/wiki/images/tools/melon_shearing.png" width="50%" alt="Bonemeal on sand">
 
 Breaking a melon block with shears will cause it to drop all nine melon slices, like in the Pocket Edition.
+
+
+
+### North Compass
+
+<img src="/KnightMiner/Inspirations/wiki/images/tools/north_compass.png" width="50%" alt="North compass pointing north when the player is facing east.">
+
+The north compass is an alternative to the vanilla compass. Instead of pointing towards the world spawn, it will point towards true north. When enabled, the vanilla compass is renamed to "Origin Compass".
+
+This is intended to help with navigation in packs which disable the debug screen, or for an alternative in packs which wish to remove the vanilla compasses spawn finding ability.
 
 
 
