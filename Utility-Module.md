@@ -41,7 +41,7 @@ Collectors are a new block that can pull items from the world and inventories, s
 
 ### Dispensers Fill Fluid Tanks
 
-<img src="/KnightMiner/Inspirations/wiki/images/utility/dispenser-fluid.png" width="50%" alt="A dispenser filling a Ceramics barrel with water">
+<img src="/KnightMiner/Inspirations/wiki/images/utility/dispenser_fluid.png" width="50%" alt="A dispenser filling a Ceramics barrel with water">
 
 Dispensers can now fill any fluid tank using a fluid container. This works with nearly any modded tank, plus vanilla cauldrons if the extended cauldrons is enabled in the recipes module. By default just vanilla iron and Ceramics clay buckets are supported, but more fluid items can be added in the config.
 
