@@ -92,7 +92,7 @@ This is intended to help with navigation in packs which disable the debug screen
 
 ### Photometer
 
-<img src="/KnightMiner/Inspirations/wiki/images/tools/north_compass.png" width="50%" alt="A photometer showing light near a torch">
+<img src="/KnightMiner/Inspirations/wiki/images/tools/photometer.png" width="50%" alt="A photometer showing light near a torch">
 
 Photometers show the light level at the players location, or at the block being targeted if held in the player's hand by changing the color of the texture. Additionally, the bottom of the texture shows red in dangerous light levels and yellow in safe levels.
 
