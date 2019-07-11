@@ -16,6 +16,16 @@ This is intended as a feature for mod packs which disable the debug screen, as i
 
 
 
+### Beacon Compass
+
+<img src="/KnightMiner/Inspirations/wiki/images/tools/beacon_compass.png" width="50%" alt="Two beacon compasses pointing to beacons">
+
+Using a beacon compass on an active beacon will point towards the location of the beacon instead of world spawn. In addition, they work across dimensions which can help link Nether portals.
+
+Beacon compasses can dyed in a crafting table and positions can be copied.
+
+
+
 ### Charged Arrow
 
 <img src="/KnightMiner/Inspirations/wiki/images/tools/charged_arrow.png" width="50%" alt="Charged arrow hitting a redstone lamp">
@@ -77,6 +87,14 @@ Breaking a melon block with shears will cause it to drop all nine melon slices, 
 The north compass is an alternative to the vanilla compass. Instead of pointing towards the world spawn, it will point towards true north. When enabled, the vanilla compass is renamed to "Origin Compass".
 
 This is intended to help with navigation in packs which disable the debug screen, or for an alternative in packs which wish to remove the vanilla compasses spawn finding ability.
+
+
+
+### Photometer
+
+<img src="/KnightMiner/Inspirations/wiki/images/tools/north_compass.png" width="50%" alt="A photometer showing light near a torch">
+
+Photometers show the light level at the players location, or at the block being targeted if held in the player's hand by changing the color of the texture. Additionally, the bottom of the texture shows red in dangerous light levels and yellow in safe levels.
 
 
 
