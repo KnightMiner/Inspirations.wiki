@@ -91,10 +91,11 @@ The heartbeet texture was created by [/u/nox-cgt](https://www.reddit.com/user/no
 
 <img src="/KnightMiner/Inspirations/wiki/images/tweaks/bonemeal.png" width="50%" alt="Bonemeal on sand">
 
-Bone meal now has two additional uses:
+Bone meal now has three additional uses:
 
 * Using bone meal on sand has a chance to produce dead bushes
 * Using bone meal on mycelium has a chance to produce red or brown mushrooms
+* Using bone meal on dirt may cause adjacent grass or mycelium to spread to the block.
 
 
 
@@ -123,6 +124,22 @@ Some unbrewable vanilla potions now have a recipe:
 - Potions of resistance can be brewed using a shulker shell
 - Potions of blindness can be brewed using an ink sac
 - Potions of decay can be brewed using a new wither skeleton drop, withered bones.
+
+
+
+### Skeleton Skull Drops
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/skeleton_skull.png" width="50%" alt="Skeleton dropping his skull">
+
+Skeletons have a rare chance to drop their skull on death, as it seemed inconsistent that wither skeletons drop skulls but not skeletons.
+
+
+
+### Spider Web Drops
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/spider_web.png" width="50%" alt="Cave spider dropping webs">
+
+Cave spiders have a chance to drop cobwebs on death, to give them an advantage in drops over regular spiders.
 
 
 

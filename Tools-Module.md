@@ -6,6 +6,20 @@ The tools module is designed to add useful new tools to aid in survival. Some of
 
 The tools module currently contains the following features:
 
+### Axe Weapon Enchantments
+
+<img src="/KnightMiner/Inspirations/wiki/images/tools/weapon_axe.png" width="50%" alt="Putting fire aspect on an axe">
+
+Inspirations changes axes so they can receive more weapon enchantments, including:
+
+* *Fire aspect:* cannot be used alongside efficency
+* *Knockback:* cannot be used alongside efficency
+* *Looting:* cannot be used alongside fortune or silk touch
+
+Additionally, if enabled axes can also receive all these enchantments along with sharpness, smite, and bane of arthropods in an enchantment table.
+
+
+
 ### Barometer
 
 <img src="/KnightMiner/Inspirations/wiki/images/tools/barometer.png" width="50%" alt="A barometer showing the player's height">
@@ -105,3 +119,19 @@ Photometers show the light level at the players location, or at the block being 
 The redstone charger is an item which can be used on a block to produce a quick redstone pulse. This pulse will "strongly power" the block that was right clicked and weakly power surrounding blocks.
 
 The pulse will last for about 1 second, or the same length as a button. If sneaking when right clicking though, the pulse will only last 1 redstone tick.
+
+
+
+### Shield Enchantments
+
+<img src="/KnightMiner/Inspirations/wiki/images/tools/enchant_shield.png" width="50%" alt="Enchanting a shield">
+
+Shields now have access to many vanilla enchantments to make them more customizable. They can receive the enchantments from books, and if configured can also be enchanted directly in a table.
+
+Shields can use the following enchantments:
+
+* Unbreaking and mending from vanilla.
+* *Protection, fire protection, blast protection, and projectile protection:* decrease damage taken when blocking. Mainly useful if the attack misses your shield.
+* *Thorns:* may randomly damage attackers hitting your shield. Cannot be used alongside fire aspect.
+* *Fire aspect:* lights attackers hitting your shield on fire. Cannot be used alongside thorns.
+* *Knockback:* increases knockback dealt to attackers hitting your shield.
