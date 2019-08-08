@@ -19,7 +19,7 @@ By the bookshelf can be crafted using any wood type, and the books comes in four
 * Tomes (bottom left): consistent, brown books of the same size
 * Ancient (bottom right): brown and tan books with an adventuring theme
 
-In addition to being decorative, bookshelves will provide an enchanting table bonus similar to vanilla bookshelves. The bonus varies based on how full the shelf is, with a full bookshelf being worth 1.5 vanilla bookselves. If filled with enchanted books, it is worth 2.5 vanilla bookshelves.
+In addition to being decorative, bookshelves will provide an enchanting table bonus similar to vanilla bookshelves. The bonus varies based on how full the shelf is, with a full bookshelf being worth 1.5 vanilla bookshelves. If filled with enchanted books, it is worth 2.5 vanilla bookshelves.
 
 The config file allow adding configuring which items are considered books based on automatic detection and direct overrides.
 
