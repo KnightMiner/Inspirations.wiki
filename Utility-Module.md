@@ -75,4 +75,4 @@ Pipes are a cheaper and more efficient version of hoppers. They can be placed in
 
 <img src="/KnightMiner/Inspirations/wiki/images/utility/redstone_torch_lever.png" width="50%" alt="Redstone torch lever being toggled by a pressure plate">
 
-The redstone torch lever is similar to a lever, except it only emits redstone power into the block it is on. Additionally, it is highly sensitive to redstone changes, meaning if it receives redstone power on any side it will toggle it's state.
+The redstone torch lever is similar to a lever, except it only emits redstone power into the block it is on. Additionally, it is highly sensitive to redstone changes, meaning if it receives redstone power on any side it will toggle its state.
