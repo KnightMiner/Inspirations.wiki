@@ -2,7 +2,7 @@ Welcome to Inspirations! Inspirations is a mod for Minecraft adding various smal
 
 ### Modules
 
-Currently, the mod is divided into four main modules:
+Currently, the mod is divided into five main modules:
 
 * **[[Building Module]]**: Adds additional building blocks to the game
 * **[[Recipes Module]]**: Adds additional methods for crafting resources
