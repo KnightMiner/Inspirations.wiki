@@ -68,15 +68,15 @@ Paths are a decorative block similar to carpets. They can be placed on most soli
 
 ### Rope and Chains
 
-<img src="/KnightMiner/Inspirations/wiki/images/building/rope.png" width="50%" alt="Rope hanging from a tree">
+<img src="/KnightMiner/Inspirations/wiki/images/building/rope_ladder.png" width="50%" alt="Ropes and chains with ladders">
 
-Ropes and chains are decorative forms of ladders. Instead of being placed on the side of a block, it is placed on the bottom. Right clicking a rope or chain with another one of the same type will extend the rope downwards.
+Ropes and chains are decorative forms of ladders. Instead of hanging from the sides of blocks, they can hang from the bottom of most blocks, including fences and walls. Right clicking a rope or chain with another one of the same type will extend the rope downwards. Additionally, using the proper item on the rope or chain turns it into a rope ladder or chain ladder
 
 Ropes come in three variants:
 
-* [Ropes](/KnightMiner/Inspirations/wiki/images/building/rope.png): crafted from string
-* [Vine Rope](/KnightMiner/Inspirations/wiki/images/building//vine_rope.png): crafted from vines
-* [Chains](/KnightMiner/Inspirations/wiki/images/building/chain.png): crafted from iron bars
+* [Ropes](/KnightMiner/Inspirations/wiki/images/building/rope.png): crafted from string. Can be turned into a rope ladder using sticks
+* [Vine Rope](/KnightMiner/Inspirations/wiki/images/building//vine_rope.png): crafted from vines. Can be turned into a vine rope ladder using sticks
+* [Chains](/KnightMiner/Inspirations/wiki/images/building/chain.png): crafted from iron bars. Can be turned into a chain rope ladder using iron nuggets
 
 
 

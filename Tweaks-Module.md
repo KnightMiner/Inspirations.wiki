@@ -38,6 +38,14 @@ The stripes on fireworks will tint based on the color of the first star in the f
 
 
 
+### Colored Portals
+
+<img src="/KnightMiner/Inspirations/wiki/images/tweaks/colored_portal.png" width="50%" alt="Blocks placed to color a portal">
+
+Placing certain blocks under portals will change the color of that column of the portal. Any block which can color a beacon beam can be used to color a portal.
+
+
+
 ### Desaddle Pigs
 <img src="/KnightMiner/Inspirations/wiki/images/tweaks/desaddle_pig.png" width="50%" alt="Desaddling a pig">
 
