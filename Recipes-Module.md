@@ -44,7 +44,7 @@ Right clicking a cauldron with dyes will dye the water the color of the dye. If 
 
 #### Dyed Water Bottles
 
-<img src="D:/Video%20Games/Minecraft/Mods/Wiki/Inspirations/KnightMiner/Inspirations/wiki/images/recipes/dyed_bottle.png" width="50%" alt="Crafting green from yellow and blue">
+<img src="/KnightMiner/Inspirations/wiki/images/recipes/dyed_bottle.png" width="50%" alt="Crafting green from yellow and blue">
 
 Right clicking a cauldron filled with dyed water allow storing it in a bottle. If the water is "pure", meaning comes from just one dye, it can be used in crafting in place of dyes.
 
