@@ -22,6 +22,8 @@ If an item is dropped into the cauldron, it will try and perform a recipe with t
 
 Since this feature adds a tile entity to cauldrons, it prevents them from being moved by pistons. Replacing the cauldron's old use in redstone is the redstone barrel from the utility module.
 
+For details on adding recipes to cauldrons in 1.16, see [[Cauldron Recipes]].
+
 
 
 ### Cauldron Potions
