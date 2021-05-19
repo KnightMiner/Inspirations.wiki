@@ -28,6 +28,7 @@ This page describes the JSON format for cauldron recipes
   * [Remove banner pattern](#remove-banner-pattern)
   * [Potion brewing](#potion-brewing)
   * [Potion fermenting](#potion-fermenting)
+- [Creating timed item recipes](#creating-timed-item-recipes)
 </td>
 </table>
 
@@ -313,3 +314,9 @@ Recipe to transform a [potion](#potion) from unfermented to a usable potion over
 
 * `type` (string): Always `inspirations:cauldron_potion_ferment`
 * `time` (boolean): Time in ticks to "ferment" the potion
+
+## Creating timed item recipes
+
+The cauldron has two main recipe formats, regular and transform recipes. The regular recipes are item sensitive, while the transform recipes are time recipes. If you wish to add an item sensitive recipe that transforms over time, the way that is supported by Inspirations is done using two recipes.
+* Make a regular recipe that converts the item into an intermediate state. Example: [place ice](/KnightMiner/Inspirations/blob/1.16/src/generated/resources/data/inspirations/recipes/cauldron/ice/place_ice.json)
+* Make a transform recipe that converts the intermediate state into the desired output. Example: [melt ice](/KnightMiner/Inspirations/blob/1.16/src/generated/resources/data/inspirations/recipes/cauldron/ice/water_from_ice_melting.json)
