@@ -344,7 +344,7 @@ Recipe that fills the Inspirations dyed bottle using 4 levels of fluid from the 
 
 Recipe that removes a single pattern from the banner consuming 4 layers of water. Uses a type of `inspirations:cauldron_remove_banner_pattern` and no other keys.
 
-[Recipe instance](/KnightMiner/Inspirations/blob/1.16/src/generated/resources/data/inspirations/recipes/cauldron/remove_banner_pattern.json
+[Recipe instance](/KnightMiner/Inspirations/blob/1.16/src/generated/resources/data/inspirations/recipes/cauldron/remove_banner_pattern.json)
 
 ### Potion brewing
 
@@ -366,7 +366,7 @@ Recipe to transform a [potion](#potion) from unfermented to a usable potion over
 * `type` (string): Always `inspirations:cauldron_potion_ferment`
 * `time` (boolean): Time in ticks to "ferment" the potion
 
-[Recipe instance](/KnightMiner/Inspirations/blob/1.16/src/generated/resources/data/inspirations/recipes/cauldron/potion/potion_ferment.json
+[Recipe instance](/KnightMiner/Inspirations/blob/1.16/src/generated/resources/data/inspirations/recipes/cauldron/potion/potion_ferment.json)
 
 ## Creating timed item recipes
 
