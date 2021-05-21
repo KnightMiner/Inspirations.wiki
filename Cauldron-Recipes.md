@@ -157,7 +157,9 @@ Custom content types require defining both name and texture through a resource p
 
 Names can be defined in any `en_us.json` language file. The format is `cauldron_contents.<mod_id>.<value>` using the same values from the recipe.
 
-Textures can be defined by creating a JSON file at `assets/inspirations/models/cauldron_contents.json`. This JSON file contains keys corresponding to each custom contents type, and values containing texture resource location. Mod IDs must be loaded for the texture to be loaded. For example, the following JSON:
+Textures can be defined by creating a JSON file at `assets/inspirations/models/cauldron_textures.json`. This JSON file contains keys corresponding to each custom contents type, and values containing texture resource location. Mod IDs must be loaded for the texture to be loaded. Note that if multiple files exist at that location in different resource packs, they will all be combined, so there is no need to copy all default values to add custom contents.
+
+For example, the following JSON:
 
 ```json
 {
